@@ -14,12 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: ver
-        run: echo "v=$(sed -n 's/^version: *//p' dist/latest.yml)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "v=$(sed -n 's/^version: *//p' dist/latest.yml)" >> "$GITHUB_OUTPUT"
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.ver.outputs.v }}
           name: In Play para computador ${{ steps.ver.outputs.v }}
-          body: Instalador do In Play para Windows. Depois de instalado, o programa se atualiza sozinho.
+          body: "Instalador do In Play para Windows. Depois de instalado, o programa se atualiza sozinho."
           make_latest: true
           files: |
             dist/latest.yml
