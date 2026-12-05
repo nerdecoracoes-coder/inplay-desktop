@@ -1,8 +1,8 @@
-version: 0.1.4
+version: 0.1.5
 files:
-  - url: InPlay-Setup-0.1.4.exe
-    sha512: gkZxP1jxFUDGki1eTFpBiapI2JapUhCwBsTUoUactpNP+1U8eE2TogCE9RFgyaiR6LqiZ7YLuvflNJGNlhGhKQ==
-    size: 86854472
-path: InPlay-Setup-0.1.4.exe
-sha512: gkZxP1jxFUDGki1eTFpBiapI2JapUhCwBsTUoUactpNP+1U8eE2TogCE9RFgyaiR6LqiZ7YLuvflNJGNlhGhKQ==
-releaseDate: '2026-12-02T16:57:49.604Z'
+  - url: InPlay-Setup-0.1.5.exe
+    sha512: N2y736cUvuFuKllcjaElCaE/lTYdQRQhNlCRdFnjxTO8aDUJF70beKRt16lLj4jLIlbQbwFJWNS8ZV0snmWh5w==
+    size: 86859525
+path: InPlay-Setup-0.1.5.exe
+sha512: N2y736cUvuFuKllcjaElCaE/lTYdQRQhNlCRdFnjxTO8aDUJF70beKRt16lLj4jLIlbQbwFJWNS8ZV0snmWh5w==
+releaseDate: '2026-12-05T13:01:41.356Z'
